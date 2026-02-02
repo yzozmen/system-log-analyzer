@@ -1,0 +1,20 @@
+Log dosyası: /Users/yagizozmen/Desktop/System Log Analyzer/logs/auth.log
+
+Event dağılımı:
+- FAILED_LOGIN: 5
+- SUCCESS_LOGIN: 1
+
+IP bazlı event özeti:
+- 10.0.0.5
+   SUCCESS_LOGIN: 1
+- 192.168.1.10
+   FAILED_LOGIN: 2
+- 203.0.113.55
+   FAILED_LOGIN: 3
+
+En çok failed login gelen IP'ler:
+- 203.0.113.55: 3
+- 192.168.1.10: 2
+
+Alarmlar:
+- Brute-force şüphesi: 203.0.113.55 (failed >= 3)
